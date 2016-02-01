@@ -2,7 +2,7 @@
 Here is a list of methods that are supported by this library
 
 ## Notification class methods
-General methods are ones that will be used more often. Service specific methods are implemented here so that those can be used if needed. But be warn when using specific methods to check for service before you use them. Library implements an exception when trying to access unsupported method.
+General methods are ones that will be used more often. Service specific methods are implemented here so that those can be used if needed. To use those methods you need to use **getService()** method to get current service.
 
 ### General available methods
 Supported methods:
