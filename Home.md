@@ -1,25 +1,3 @@
 # Documentation
-Here is a list of methods that are supported by this library
 
-## Notification class methods
-General methods are ones that will be used more often. Service specific methods are implemented here so that those can be used if needed. To use those methods you need to use **getService()** method to get current service.
-
-### General available methods
-Supported methods:
-* sendMessage(Message $message)
-* getService()
-* setNotificationTTL($ttl)
-* checkPayload(Message $message)
-
-### APNS - Apple Push Notification Server
-> To learn more about this service go to [official APNS site](https://developer.apple.com/library/ios/documentation/NetworkingInternet/Conceptual/RemoteNotificationsPG/Chapters/ApplePushService.html).
-
-Supported methods:
-* setIdentifier($identifier)
-* setPriority($priority)
-
-### GCM - Google Cloud Messaging
-> To learn more about this service go to [official GCM site](https://developers.google.com/cloud-messaging/).
-
-Supported methods:
-* setRestrictedPackageName($restrictedPackageName)
+Here is a simple documentation to help you better understand and use this library
